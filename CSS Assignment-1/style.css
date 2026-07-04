@@ -1,0 +1,31 @@
+.container {
+ background-image: url(../Logo/pexels-erychist-10002692.jpg);
+  width: 1300px;
+  height: 1300px;
+  border: 5px;
+  border-radius: 3px;
+  opacity: 0.8;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  text-align: center;
+  text-decoration: wavy;
+  text-decoration: black;
+  font-size: 50px;
+  text-decoration: underline;
+  text-transform: uppercase;
+  text-shadow: 2px 2px darkred
+  
+}
+
+.para{
+  border-radius: 5px;
+
+  text-transform: capitalize;
+  text-shadow: 2px 2px red;
+  color:black;
+  text-align: center;
+  text-decoration:underline ;
+  font-size: 30px;
+  background-color: lightslategray;
+}
